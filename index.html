@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Shopping List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Shopping List 🛒</h2>
+
+    <div class="input-area">
+      <input type="text" id="itemName" placeholder="Item Name">
+      <input type="number" id="itemPrice" placeholder="Price">
+      <button id="addBtn">Add</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <h3>Total Purchased: KSh <span id="total">0</span></h3>
+
+    <button id="clearBtn" class="clear-btn">Clear List</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
